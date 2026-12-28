@@ -1,0 +1,10 @@
+{
+  "streams": [
+    {
+      "name": "BFBS TV Main",
+      "environment": "production",
+      "type": "hls",
+      "url": "https://edge-test.bfbs.com/live/bfbs-tv-1/gh-7f39a26c/master.m3u8"
+    }
+  ]
+}
